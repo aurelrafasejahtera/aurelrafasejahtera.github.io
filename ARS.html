@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PT Aurel Rafa Sejahtera - Penyedia Kebutuhan Pokok & Rumah Tangga Terpercaya</title>
+  <meta name="description" content="Menyediakan bahan pokok, peralatan rumah tangga, dan kebutuhan peternakan berkualitas untuk keluarga, UMKM, dan bisnis sejak 2015.">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#059669',
+            'primary-dark': '#047857',
+            'accent': '#f59e0b',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    body { 
+      font-family: 'Inter', sans-serif;
+      scroll-behavior: smooth;
+    }
+    
+    .hero-gradient {
+      background: linear-gradient(135deg, #059669 0%, #047857 100%);
+    }
+    
+    .section-padding {
+      padding-top: 5rem;
+      padding-bottom: 5rem;
+    }
+    
+    .card-hover {
+      transition: all 0.3s ease;
+    }
+    
+    .card-hover:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px -5px rgba(5, 150, 105, 0.1);
+    }
+    
+    .cta-button {
+      background: linear-gradient(135deg, #059669 0%, #047857 100%);
+      transition: all 0.3s ease;
+    }
+    
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(5, 150, 105, 0.2);
+    }
+    
+    .timeline-connector {
+      position: relative;
+    }
+    
+    .timeline-connector::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 0;
+      transform: translateX(-50%);
+      width: 2px;
+      height: 100%;
+      background: #e5e7eb;
+    }
+    
+    @media (max-width: 768px) {
+      .timeline-connector::before {
+        left: 20px;
+      }
+    }
+    
+    .logo-container {
+      background: linear-gradient(135deg, #059669 0%, #047857 100%);
+      border-radius: 12px;
+      padding: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .logo-text {
+      font-weight: 700;
+      background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navigation -->
+  <nav class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4">
+      <div class="flex justify-between items-center">
+        <!-- Logo dengan ARS -->
+        <div class="flex items-center">
+          <div class="logo-container mr-3">
+            <div class="bg-white p-2 rounded-lg flex items-center justify-center">
+              <img 
+                src="ARS.jpeg" 
+                alt="ARS Logo" 
+                class="h-12 w-auto"
+              />
+            </div>
+
+          </div>
+          <div>
+            <h1 class="text-xl font-bold text-primary">PT Aurel Rafa Sejahtera</h1>
+            <p class="text-xs text-gray-500">Solusi Kebutuhan Sehari-hari</p>
+          </div>
+        </div>
+        
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex space-x-8">
+          <a href="#beranda" class="font-medium hover:text-primary transition">Beranda</a>
+          <a href="#tentang" class="font-medium hover:text-primary transition">Tentang Kami</a>
+          <a href="#sejarah" class="font-medium hover:text-primary transition">Sejarah</a>
+          <a href="#produk" class="font-medium hover:text-primary transition">Produk</a>
+          <a href="#kontak" class="bg-primary text-white px-6 py-2 rounded-lg hover:bg-primary-dark transition">
+            Hubungi Kami
+          </a>
+        </div>
+        
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-button" class="md:hidden text-gray-700">
+          <i class="fa-solid fa-bars text-2xl"></i>
+        </button>
+      </div>
+      
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="md:hidden hidden bg-white border-t mt-4">
+        <div class="px-2 py-3 space-y-2">
+          <a href="#beranda" class="block px-4 py-3 rounded-lg hover:bg-gray-100">Beranda</a>
+          <a href="#tentang" class="block px-4 py-3 rounded-lg hover:bg-gray-100">Tentang Kami</a>
+          <a href="#sejarah" class="block px-4 py-3 rounded-lg hover:bg-gray-100">Sejarah</a>
+          <a href="#produk" class="block px-4 py-3 rounded-lg hover:bg-gray-100">Produk</a>
+          <a href="#kontak" class="block px-4 py-3 rounded-lg bg-primary text-white text-center">Hubungi Kami</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="beranda" class="hero-gradient text-white pt-20 pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <div class="flex items-center mb-6">
+            <!-- Logo ARS di Hero -->
+            <div class="logo-container mr-4">
+              <div class="bg-white p-3 rounded-lg">
+                  <img 
+                    src="ARS.jpeg" 
+                    alt="ARS Logo" 
+                    class="h-12 w-auto"
+                  />
+              </div>
+            </div>
+            <div>
+              <h1 class="text-2xl font-bold">PT Aurel Rafa Sejahtera</h1>
+              <p class="opacity-90">Sejak 2015</p>
+            </div>
+          </div>
+          
+          <h2 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+            Kebutuhan Pokok & Rumah Tangga Lengkap dalam Satu Solusi
+          </h2>
+          
+          <p class="text-xl mb-8 opacity-90">
+            Menyediakan bahan pokok, peralatan rumah tangga, dan kebutuhan peternakan berkualitas untuk keluarga, UMKM, dan bisnis Anda.
+          </p>
+          
+          <div class="flex flex-wrap gap-4">
+            <a href="#produk" class="cta-button text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center">
+              <i class="fas fa-boxes-stacked mr-2"></i>Lihat Produk Kami
+            </a>
+            <a href="#kontak" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-primary transition duration-300 inline-flex items-center">
+              <i class="fas fa-phone-alt mr-2"></i>Konsultasi Gratis
+            </a>
+          </div>
+        </div>
+        
+        <div class="flex justify-center">
+          <div class="relative">
+            <div class="bg-white bg-opacity-20 rounded-2xl p-8 backdrop-blur-sm">
+              <div class="text-center">
+                <!-- Logo ARS besar di samping -->
+                <div class="flex justify-center mb-6">
+                  <div class="logo-container">
+                    <div class="bg-white p-4 rounded-lg">
+                      <div class="text-center">
+                        <img 
+                        src="ARS.jpeg" 
+                        alt="ARS Logo" 
+                        class="h-12 w-auto"
+                      />
+                        <div class="text-sm text-gray-500 mt-2">Since 2015</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                <h3 class="text-xl font-semibold mb-4">Melayani Berbagai Kebutuhan</h3>
+                <div class="grid grid-cols-2 gap-4">
+                  <div class="bg-white bg-opacity-20 p-4 rounded-lg">
+                    <i class="fas fa-home text-2xl mb-2"></i>
+                    <p class="text-sm">Keluarga</p>
+                  </div>
+                  <div class="bg-white bg-opacity-20 p-4 rounded-lg">
+                    <i class="fas fa-store-alt text-2xl mb-2"></i>
+                    <p class="text-sm">UMKM</p>
+                  </div>
+                  <div class="bg-white bg-opacity-20 p-4 rounded-lg">
+                    <i class="fas fa-building text-2xl mb-2"></i>
+                    <p class="text-sm">Bisnis</p>
+                  </div>
+                  <div class="bg-white bg-opacity-20 p-4 rounded-lg">
+                    <i class="fas fa-tractor text-2xl mb-2"></i>
+                    <p class="text-sm">Peternakan</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang Kami (Ringkas) -->
+  <section id="tentang" class="section-padding">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-12">
+        <div class="flex justify-center mb-6">
+          <div class="logo-container">
+            <div class="bg-white p-3 rounded-lg">
+              <img 
+                    src="ARS.jpeg" 
+                    alt="ARS Logo" 
+                    class="h-12 w-auto"
+                  />
+            </div>
+          </div>
+        </div>
+        <h2 class="text-3xl font-bold text-gray-800 mb-4">Tentang Kami</h2>
+        <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+      </div>
+      
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <div class="bg-gradient-to-br from-primary to-primary-dark p-1 rounded-2xl">
+            <div class="bg-white p-8 rounded-xl">
+              <div class="flex items-center mb-6">
+                <div class="logo-container mr-4">
+                  <div class="bg-white p-2 rounded-lg">
+                    <img 
+                    src="ARS.jpeg" 
+                    alt="ARS Logo" 
+                    class="h-12 w-auto"
+                  />
+                  </div>
+                </div>
+                <h3 class="text-2xl font-bold text-primary">PT Aurel Rafa Sejahtera</h3>
+              </div>
+              <p class="text-gray-700 leading-relaxed mb-6">
+                Sejak tahun 2015, kami berkomitmen menjadi mitra terpercaya dalam penyediaan kebutuhan sehari-hari. Nama <strong>"Aurel Rafa Sejahtera"</strong> yang berarti "cahaya kemakmuran" mencerminkan visi kami untuk memberikan solusi terbaik bagi masyarakat.
+              </p>
+              <div class="flex items-center">
+                <div class="bg-green-100 text-primary p-3 rounded-lg mr-4">
+                  <i class="fas fa-check"></i>
+                </div>
+                <div>
+                  <p class="font-semibold">Fokus utama kami:</p>
+                  <p class="text-gray-600">Kualitas produk, harga kompetitif, dan pelayanan terbaik</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div>
+          <div class="space-y-6">
+            <div class="bg-green-50 p-6 rounded-xl">
+              <div class="flex items-start">
+                <div class="bg-primary text-white p-3 rounded-lg mr-4">
+                  <i class="fas fa-eye"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-lg mb-2">Visi Kami</h4>
+                  <p class="text-gray-600">Menjadi perusahaan penyedia kebutuhan pokok dan rumah tangga terpercaya yang meningkatkan kualitas hidup masyarakat.</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="bg-green-50 p-6 rounded-xl">
+              <div class="flex items-start">
+                <div class="bg-primary text-white p-3 rounded-lg mr-4">
+                  <i class="fas fa-bullseye"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-lg mb-2">Misi Kami</h4>
+                  <ul class="text-gray-600 space-y-1">
+                    <li>• Menyediakan produk berkualitas dengan harga terjangkau</li>
+                    <li>• Memberikan pelayanan terbaik kepada pelanggan</li>
+                    <li>• Membangun kemitraan yang saling menguntungkan</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sejarah Lengkap -->
+  <section id="sejarah" class="section-padding bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-12">
+        <div class="flex justify-center mb-6">
+          <div class="logo-container">
+            <div class="bg-white p-3 rounded-lg">
+                    <img 
+                    src="ARS.jpeg" 
+                    alt="ARS Logo" 
+                    class="h-12 w-auto"
+                  />
+            </div>
+          </div>
+        </div>
+        <h2 class="text-3xl font-bold text-gray-800 mb-4">Perjalanan Kami</h2>
+        <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+        <p class="text-gray-600 max-w-3xl mx-auto">Cerita perjalanan PT Aurel Rafa Sejahtera dari awal berdiri hingga saat ini</p>
+      </div>
+      
+      <div class="relative timeline-connector pt-8 pb-16">
+        <!-- Tahun 2015 -->
+        <div class="flex flex-col md:flex-row items-center mb-16 relative">
+          <div class="md:w-1/2 md:text-right md:pr-12 mb-6 md:mb-0">
+            <div class="bg-white p-8 rounded-xl shadow-sm card-hover">
+              <div class="flex items-center mb-4">
+                <div class="bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center mr-4">
+                  <span class="font-bold">2015</span>
+                </div>
+                <h3 class="text-xl font-bold text-primary">Awal Berdiri</h3>
+              </div>
+              <p class="text-gray-600">
+                PT Aurel Rafa Sejahtera didirikan dengan fokus sebagai distributor kebutuhan pokok untuk pasar lokal. Dengan modal terbatas namun semangat besar, kami memulai dengan melayani kebutuhan dasar masyarakat di wilayah sekitar.
+              </p>
+              <div class="mt-4">
+                <div class="inline-flex items-center px-3 py-1 bg-green-100 text-primary rounded-full text-sm">
+                  <i class="fas fa-seedling mr-2"></i>Mulai dari Kebutuhan Pokok
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="md:w-1/2 md:pl-12 flex justify-center md:justify-start">
+            <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white text-2xl z-10">
+              <i class="fas fa-seedling"></i>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Tahun 2017 -->
+        <div class="flex flex-col md:flex-row items-center mb-16 relative">
+          <div class="md:w-1/2 md:pl-12 order-2 md:order-1">
+            <div class="bg-white p-8 rounded-xl shadow-sm card-hover">
+              <div class="flex items-center mb-4">
+                <div class="bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center mr-4">
+                  <span class="font-bold">2017</span>
+                </div>
+                <h3 class="text-xl font-bold text-primary">Ekspansi Produk</h3>
+              </div>
+              <p class="text-gray-600">
+                Melihat kebutuhan pasar yang berkembang, kami menambahkan lini produk peralatan rumah tangga. Ekspansi ini memungkinkan kami melayani kebutuhan yang lebih lengkap bagi keluarga dan usaha kecil.
+              </p>
+              <div class="mt-4">
+                <div class="inline-flex items-center px-3 py-1 bg-green-100 text-primary rounded-full text-sm">
+                  <i class="fas fa-home mr-2"></i>+ Peralatan Rumah Tangga
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="md:w-1/2 md:pr-12 flex justify-center md:justify-end order-1 md:order-2 mb-6 md:mb-0">
+            <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white text-2xl z-10">
+              <i class="fas fa-home"></i>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Tahun 2020 -->
+        <div class="flex flex-col md:flex-row items-center mb-16 relative">
+          <div class="md:w-1/2 md:text-right md:pr-12 mb-6 md:mb-0">
+            <div class="bg-white p-8 rounded-xl shadow-sm card-hover">
+              <div class="flex items-center mb-4">
+                <div class="bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center mr-4">
+                  <span class="font-bold">2020</span>
+                </div>
+                <h3 class="text-xl font-bold text-primary">Modernisasi & Digitalisasi</h3>
+              </div>
+              <p class="text-gray-600">
+                Kami melakukan transformasi dengan mengadopsi sistem manajemen gudang digital dan memperluas produk ke kebutuhan peternakan. Transformasi ini meningkatkan efisiensi operasional dan memperluas jangkauan pelayanan.
+              </p>
+              <div class="mt-4">
+                <div class="inline-flex items-center px-3 py-1 bg-green-100 text-primary rounded-full text-sm">
+                  <i class="fas fa-laptop mr-2"></i>+ Kebutuhan Peternakan
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="md:w-1/2 md:pl-12 flex justify-center md:justify-start">
+            <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white text-2xl z-10">
+              <i class="fas fa-laptop"></i>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Tahun 2023-Sekarang -->
+        <div class="flex flex-col md:flex-row items-center relative">
+          <div class="md:w-1/2 md:pl-12 order-2 md:order-1">
+            <div class="bg-white p-8 rounded-xl shadow-sm card-hover">
+              <div class="flex items-center mb-4">
+                <div class="bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center mr-4">
+                  <span class="font-bold">2023+</span>
+                </div>
+                <h3 class="text-xl font-bold text-primary">Era Baru Pelayanan</h3>
+              </div>
+              <p class="text-gray-600">
+                Saat ini, PT Aurel Rafa Sejahtera telah berkembang menjadi perusahaan yang melayani berbagai segmen: keluarga, UMKM, peternakan, dan bisnis. Dengan jaringan distribusi yang terus berkembang, kami berkomitmen untuk terus memberikan yang terbaik.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <div class="inline-flex items-center px-3 py-1 bg-green-100 text-primary rounded-full text-sm">
+                  <i class="fas fa-rocket mr-2"></i>Solusi Lengkap
+                </div>
+                <div class="inline-flex items-center px-3 py-1 bg-green-100 text-primary rounded-full text-sm">
+                  <i class="fas fa-users mr-2"></i>Multi Segmen
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="md:w-1/2 md:pr-12 flex justify-center md:justify-end order-1 md:order-2 mb-6 md:mb-0">
+            <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white text-2xl z-10">
+              <i class="fas fa-rocket"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Produk & Layanan -->
+  <section id="produk" class="section-padding">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-12">
+        <div class="flex justify-center mb-6">
+          <div class="logo-container">
+            <div class="bg-white p-3 rounded-lg">
+                    <img 
+                    src="ARS.jpeg" 
+                    alt="ARS Logo" 
+                    class="h-12 w-auto"
+                  />
+            </div>
+          </div>
+        </div>
+        <h2 class="text-3xl font-bold text-gray-800 mb-4">Produk & Layanan Kami</h2>
+        <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+        <p class="text-gray-600 max-w-3xl mx-auto">Solusi lengkap untuk berbagai kebutuhan sehari-hari</p>
+      </div>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Produk 1 -->
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 card-hover">
+          <div class="bg-green-100 text-primary w-20 h-20 rounded-2xl flex items-center justify-center mb-6 mx-auto">
+            <i class="fas fa-wheat-awn text-3xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-center mb-4">Bahan Pokok</h3>
+          <p class="text-gray-600 text-center mb-6">
+            Kebutuhan dasar berkualitas untuk keluarga dan usaha Anda
+          </p>
+          <ul class="space-y-2 text-gray-600">
+            <li class="flex items-center">
+              <i class="fas fa-check text-green-500 mr-3"></i>
+              Beras berbagai jenis dan kualitas
+            </li>
+            <li class="flex items-center">
+              <i class="fas fa-check text-green-500 mr-3"></i>
+              Gula pasir & minyak goreng
+            </li>
+            <li class="flex items-center">
+              <i class="fas fa-check text-green-500 mr-3"></i>
+              Tepung & bahan makanan pokok
+            </li>
+            <li class="flex items-center">
+              <i class="fas fa-check text-green-500 mr-3"></i>
+              Paket sembako lengkap
+            </li>
+          </ul>
+          <div class="text-center mt-6">
+            <a href="#kontak" class="text-primary font-semibold hover:text-primary-dark inline-flex items-center">
+              Tanya Stok <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Produk 2 -->
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 card-hover">
+          <div class="bg-green-100 text-primary w-20 h-20 rounded-2xl flex items-center justify-center mb-6 mx-auto">
+            <i class="fas fa-house-chimney text-3xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-center mb-4">Peralatan Rumah Tangga</h3>
+          <p class="text-gray-600 text-center mb-6">
+            Perlengkapan lengkap untuk rumah dan usaha Anda
+          </p>
+          <ul class="space-y-2 text-gray-600">
+            <li class="flex items-center">
+              <i class="fas fa-check text-green-500 mr-3"></i>
+              Peralatan dapur dan memasak
+            </li>
+            <li class="flex items-center">
+              <i class="fas fa-check text-green-500 mr-3"></i>
+              Alat kebersihan rumah
+            </li>
+            <li class="flex items-center">
+              <i class="fas fa-check text-green-500 mr-3"></i>
+              Perlengkapan makan & minum
+            </li>
+            <li class="flex items-center">
+              <i class="fas fa-check text-green-500 mr-3"></i>
+              Peralatan rumah tangga lainnya
+            </li>
+          </ul>
+          <div class="text-center mt-6">
+            <a href="#kontak" class="text-primary font-semibold hover:text-primary-dark inline-flex items-center">
+              Konsultasi Kebutuhan <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Produk 3 -->
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 card-hover">
+          <div class="bg-green-100 text-primary w-20 h-20 rounded-2xl flex items-center justify-center mb-6 mx-auto">
+            <i class="fas fa-cow text-3xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-center mb-4">Kebutuhan Peternakan</h3>
+          <p class="text-gray-600 text-center mb-6">
+            Solusi untuk peternakan modern dan tradisional
+          </p>
+          <ul class="space-y-2 text-gray-600">
+            <li class="flex items-center">
+              <i class="fas fa-check text-green-500 mr-3"></i>
+              Pakan ternak sapi/ayam/kambing
+            </li>
+            <li class="flex items-center">
+              <i class="fas fa-check text-green-500 mr-3"></i>
+              Vitamin & obat hewan
+            </li>
+            <li class="flex items-center">
+              <i class="fas fa-check text-green-500 mr-3"></i>
+              Perlengkapan peternakan
+            </li>
+            <li class="flex items-center">
+              <i class="fas fa-check text-green-500 mr-3"></i>
+              Konsultasi peternakan gratis
+            </li>
+          </ul>
+          <div class="text-center mt-6">
+            <a href="#kontak" class="text-primary font-semibold hover:text-primary-dark inline-flex items-center">
+              Konsultasi Gratis <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- CTA setelah produk -->
+      <div class="text-center mt-16">
+        <div class="inline-block bg-green-50 border border-green-100 rounded-2xl p-8">
+          <div class="flex justify-center mb-4">
+            <div class="logo-container">
+              <div class="bg-white p-2 rounded-lg">
+                    <img 
+                    src="ARS.jpeg" 
+                    alt="ARS Logo" 
+                    class="h-12 w-auto"
+                  />
+              </div>
+            </div>
+          </div>
+          <h3 class="text-2xl font-bold text-primary mb-4">Butuh Produk Lainnya?</h3>
+          <p class="text-gray-600 mb-6 max-w-2xl mx-auto">
+            Kami juga menyediakan berbagai kebutuhan lainnya. Hubungi kami untuk konsultasi kebutuhan khusus Anda.
+          </p>
+          <a href="#kontak" class="cta-button text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center">
+            <i class="fas fa-comments mr-2"></i>Konsultasi Gratis Sekarang
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Keunggulan -->
+  <section class="section-padding bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-12">
+        <div class="flex justify-center mb-6">
+          <div class="logo-container">
+            <div class="bg-white p-3 rounded-lg">
+                    <img 
+                    src="ARS.jpeg" 
+                    alt="ARS Logo" 
+                    class="h-12 w-auto"
+                  />
+            </div>
+          </div>
+        </div>
+        <h2 class="text-3xl font-bold text-gray-800 mb-4">Mengapa Memilih Kami?</h2>
+        <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+        <p class="text-gray-600 max-w-3xl mx-auto">Keunggulan yang membuat kami berbeda</p>
+      </div>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Keunggulan 1 -->
+        <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+          <div class="bg-green-100 text-primary w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-award text-2xl"></i>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Kualitas Terjamin</h4>
+          <p class="text-gray-600 text-sm">Produk dengan standar kualitas tinggi dari supplier terpercaya</p>
+        </div>
+        
+        <!-- Keunggulan 2 -->
+        <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+          <div class="bg-green-100 text-primary w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-tags text-2xl"></i>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Harga Kompetitif</h4>
+          <p class="text-gray-600 text-sm">Harga terjangkau dengan kualitas terbaik di kelasnya</p>
+        </div>
+        
+        <!-- Keunggulan 3 -->
+        <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+          <div class="bg-green-100 text-primary w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-truck-fast text-2xl"></i>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Pengiriman Cepat</h4>
+          <p class="text-gray-600 text-sm">Sistem distribusi efisien untuk pengiriman tepat waktu</p>
+        </div>
+        
+        <!-- Keunggulan 4 -->
+        <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+          <div class="bg-green-100 text-primary w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-headset text-2xl"></i>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Pelayanan Ramah</h4>
+          <p class="text-gray-600 text-sm">Tim customer service siap membantu dengan solusi terbaik</p>
+        </div>
+      </div>
+      
+      <!-- Cara Pemesanan -->
+      <div class="mt-16 bg-white rounded-2xl shadow-sm p-8">
+        <div class="text-center mb-8">
+          <div class="flex justify-center mb-4">
+            <div class="logo-container">
+              <div class="bg-white p-2 rounded-lg">
+                    <img 
+                    src="ARS.jpeg" 
+                    alt="ARS Logo" 
+                    class="h-12 w-auto"
+                  />
+              </div>
+            </div>
+          </div>
+          <h3 class="text-2xl font-bold text-primary mb-4">Cara Pemesanan Mudah</h3>
+          <p class="text-gray-600">Hanya 3 langkah untuk mendapatkan produk yang Anda butuhkan</p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="text-center">
+            <div class="bg-green-100 text-primary w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">1</div>
+            <h4 class="font-bold text-lg mb-2">Hubungi Kami</h4>
+            <p class="text-gray-600 text-sm">Konsultasikan kebutuhan Anda melalui telepon, WhatsApp, atau email</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="bg-green-100 text-primary w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">2</div>
+            <h4 class="font-bold text-lg mb-2">Konfirmasi Pesanan</h4>
+            <p class="text-gray-600 text-sm">Tim kami akan konfirmasi ketersediaan produk dan harga</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="bg-green-100 text-primary w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">3</div>
+            <h4 class="font-bold text-lg mb-2">Pengiriman</h4>
+            <p class="text-gray-600 text-sm">Produk dikirim ke alamat Anda atau bisa diambil di gudang kami</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Melayani Siapa -->
+  <section class="section-padding">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-12">
+        <div class="flex justify-center mb-6">
+          <div class="logo-container">
+            <div class="bg-white p-3 rounded-lg">
+                    <img 
+                    src="ARS.jpeg" 
+                    alt="ARS Logo" 
+                    class="h-12 w-auto"
+                  />
+            </div>
+          </div>
+        </div>
+        <h2 class="text-3xl font-bold text-gray-800 mb-4">Kami Melayani</h2>
+        <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+        <p class="text-gray-600 max-w-3xl mx-auto">Berbagai segmen pelanggan yang telah mempercayai kami</p>
+      </div>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white p-8 rounded-xl shadow-sm text-center card-hover">
+          <div class="bg-green-50 text-primary w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-home text-3xl"></i>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Keluarga</h4>
+          <p class="text-gray-600 text-sm">Kebutuhan sehari-hari rumah tangga dengan kualitas terbaik</p>
+        </div>
+        
+        <div class="bg-white p-8 rounded-xl shadow-sm text-center card-hover">
+          <div class="bg-green-50 text-primary w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-store-alt text-3xl"></i>
+          </div>
+          <h4 class="font-bold text-lg mb-2">UMKM & Toko</h4>
+          <p class="text-gray-600 text-sm">Pasokan barang untuk usaha kecil dan menengah</p>
+        </div>
+        
+        <div class="bg-white p-8 rounded-xl shadow-sm text-center card-hover">
+          <div class="bg-green-50 text-primary w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-tractor text-3xl"></i>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Peternak</h4>
+          <p class="text-gray-600 text-sm">Kebutuhan peternakan dari pakan hingga perlengkapan</p>
+        </div>
+        
+        <div class="bg-white p-8 rounded-xl shadow-sm text-center card-hover">
+          <div class="bg-green-50 text-primary w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-building text-3xl"></i>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Perusahaan</h4>
+          <p class="text-gray-600 text-sm">Pengadaan untuk kebutuhan operasional perusahaan</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak" class="section-padding bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-12">
+        <div class="flex justify-center mb-6">
+          <div class="logo-container">
+            <div class="bg-white p-3 rounded-lg">
+              <div class="text-center">
+                <img 
+                    src="ARS.jpeg" 
+                    alt="ARS Logo" 
+                    class="h-12 w-auto"
+                  />
+              </div>
+            </div>
+          </div>
+        </div>
+        <h2 class="text-3xl font-bold text-gray-800 mb-4">Hubungi Kami</h2>
+        <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+        <p class="text-gray-600 max-w-3xl mx-auto">Siap melayani kebutuhan Anda dengan solusi terbaik</p>
+      </div>
+      
+      <div class="grid lg:grid-cols-2 gap-12">
+        <!-- Informasi Kontak -->
+        <div>
+          <div class="bg-white rounded-2xl shadow-sm p-8">
+            <div class="flex items-center mb-8">
+              <div class="logo-container mr-4">
+                <div class="bg-white p-2 rounded-lg">
+                    <img 
+                    src="ARS.jpeg" 
+                    alt="ARS Logo" 
+                    class="h-12 w-auto"
+                  />
+                </div>
+              </div>
+              <h3 class="text-2xl font-bold text-primary">Informasi Kontak</h3>
+            </div>
+            
+            <div class="space-y-6">
+              <!-- Telepon -->
+              <div class="flex items-start">
+                <div class="bg-green-100 text-primary p-3 rounded-lg mr-4">
+                  <i class="fas fa-phone-alt"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-lg mb-1">Telepon & WhatsApp</h4>
+                  <p class="text-gray-600">(021) 1234-5678</p>
+                  <p class="text-gray-600">0812-3456-7890 (WhatsApp)</p>
+                </div>
+              </div>
+              
+              <!-- Email -->
+              <div class="flex items-start">
+                <div class="bg-green-100 text-primary p-3 rounded-lg mr-4">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-lg mb-1">Email</h4>
+                  <p class="text-gray-600">info@aurelrafasejahtera.co.id</p>
+                  <p class="text-gray-600">sales@aurelrafasejahtera.co.id</p>
+                </div>
+              </div>
+              
+              <!-- Alamat -->
+              <div class="flex items-start">
+                <div class="bg-green-100 text-primary p-3 rounded-lg mr-4">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-lg mb-1">Alamat</h4>
+                  <p class="text-gray-600">
+                    Jl. Kemakmuran No. 123, Jakarta Selatan<br>
+                    DKI Jakarta, Indonesia 12560
+                  </p>
+                </div>
+              </div>
+              
+              <!-- Jam Operasional -->
+              <div class="flex items-start">
+                <div class="bg-green-100 text-primary p-3 rounded-lg mr-4">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-lg mb-1">Jam Operasional</h4>
+                  <p class="text-gray-600">Senin - Jumat: 08:00 - 17:00 WIB</p>
+                  <p class="text-gray-600">Sabtu: 08:00 - 12:00 WIB</p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Social Media -->
+            <div class="mt-8 pt-8 border-t">
+              <h4 class="font-bold text-lg mb-4">Ikuti Kami</h4>
+              <div class="flex space-x-4 text-2xl">
+                <a href="#" class="text-primary hover:text-primary-dark">
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="text-primary hover:text-primary-dark">
+                  <i class="fab fa-facebook"></i>
+                </a>
+                <a href="#" class="text-primary hover:text-primary-dark">
+                  <i class="fab fa-tiktok"></i>
+                </a>
+                <a href="#" class="text-primary hover:text-primary-dark">
+                  <i class="fab fa-youtube"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Form Kontak -->
+        <div>
+          <div class="bg-white rounded-2xl shadow-sm p-8">
+            <div class="flex items-center mb-8">
+              <div class="logo-container mr-4">
+                <div class="bg-white p-2 rounded-lg">
+                    <img 
+                    src="ARS.jpeg" 
+                    alt="ARS Logo" 
+                    class="h-12 w-auto"
+                  />
+                </div>
+              </div>
+              <h3 class="text-2xl font-bold text-primary">Konsultasi Gratis</h3>
+            </div>
+            
+            <form id="contact-form">
+              <div class="space-y-6">
+                <div>
+                  <label class="block text-gray-700 mb-2 font-medium">Nama Lengkap</label>
+                  <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition" placeholder="Nama Anda" required>
+                </div>
+                
+                <div>
+                  <label class="block text-gray-700 mb-2 font-medium">Email</label>
+                  <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition" placeholder="email@anda.com" required>
+                </div>
+                
+                <div>
+                  <label class="block text-gray-700 mb-2 font-medium">Nomor Telepon</label>
+                  <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition" placeholder="0812-3456-7890" required>
+                </div>
+                
+                <div>
+                  <label class="block text-gray-700 mb-2 font-medium">Jenis Kebutuhan</label>
+                  <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition">
+                    <option value="">Pilih kebutuhan Anda</option>
+                    <option value="bahan-pokok">Bahan Pokok/Sembako</option>
+                    <option value="peralatan">Peralatan Rumah Tangga</option>
+                    <option value="peternakan">Kebutuhan Peternakan</option>
+                    <option value="lainnya">Lainnya</option>
+                  </select>
+                </div>
+                
+                <div>
+                  <label class="block text-gray-700 mb-2 font-medium">Pesan</label>
+                  <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition" placeholder="Jelaskan kebutuhan Anda..." required></textarea>
+                </div>
+                
+                <button type="submit" class="w-full cta-button text-white py-3 rounded-lg font-semibold">
+                  <i class="fas fa-paper-plane mr-2"></i>Kirim Pesan
+                </button>
+                
+                <p class="text-sm text-gray-500 text-center">
+                  Tim kami akan membalas pesan Anda dalam 1x24 jam pada hari kerja.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-primary-dark text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid md:grid-cols-4 gap-8 mb-8">
+        <!-- Company Info -->
+        <div>
+          <div class="flex items-center mb-4">
+            <div class="logo-container mr-3">
+              <div class="bg-white p-2 rounded-lg">
+                    <img 
+                    src="ARS.jpeg" 
+                    alt="ARS Logo" 
+                    class="h-12 w-auto"
+                  />
+              </div>
+            </div>
+            <div>
+              <h2 class="text-xl font-bold">PT Aurel Rafa Sejahtera</h2>
+              <p class="text-green-100 text-xs">Sejak 2015</p>
+            </div>
+          </div>
+          <p class="text-green-100 text-sm">
+            Penyedia kebutuhan pokok, peralatan rumah tangga, dan kebutuhan peternakan berkualitas untuk keluarga, UMKM, dan bisnis.
+          </p>
+        </div>
+        
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-bold text-lg mb-4">Tautan Cepat</h4>
+          <ul class="space-y-2 text-green-100">
+            <li><a href="#beranda" class="hover:text-white">Beranda</a></li>
+            <li><a href="#tentang" class="hover:text-white">Tentang Kami</a></li>
+            <li><a href="#sejarah" class="hover:text-white">Sejarah</a></li>
+            <li><a href="#produk" class="hover:text-white">Produk</a></li>
+            <li><a href="#kontak" class="hover:text-white">Kontak</a></li>
+          </ul>
+        </div>
+        
+        <!-- Produk -->
+        <div>
+          <h4 class="font-bold text-lg mb-4">Produk Kami</h4>
+          <ul class="space-y-2 text-green-100">
+            <li class="hover:text-white">Bahan Pokok</li>
+            <li class="hover:text-white">Peralatan Rumah Tangga</li>
+            <li class="hover:text-white">Kebutuhan Peternakan</li>
+            <li class="hover:text-white">Paket Sembako</li>
+          </ul>
+        </div>
+        
+        <!-- Newsletter -->
+        <div>
+          <h4 class="font-bold text-lg mb-4">Info Promo</h4>
+          <p class="text-green-100 text-sm mb-4">Dapatkan info promo dan produk terbaru</p>
+          <div class="flex">
+            <input type="email" placeholder="Email Anda" class="px-4 py-2 rounded-l-lg text-gray-800 w-full">
+            <button class="bg-primary hover:bg-green-600 px-4 py-2 rounded-r-lg">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="border-t border-green-800 pt-8 text-center">
+        <div class="flex justify-center mb-4">
+          <div class="logo-container">
+            <div class="bg-white p-1 rounded-lg">
+                    <img 
+                    src="ARS.jpeg" 
+                    alt="ARS Logo" 
+                    class="h-12 w-auto"
+                  />
+            </div>
+          </div>
+        </div>
+        <p class="mb-4">&copy; 2015 - 2025 PT Aurel Rafa Sejahtera. Hak Cipta Dilindungi Undang-Undang.</p>
+        <div class="text-green-200 text-sm">
+          <p>Melayani dengan hati sejak 2015</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-white p-3 rounded-full shadow-lg hover:bg-primary-dark transition duration-300 hidden z-40">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    
+    mobileMenuButton.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    
+    // Close mobile menu when clicking a link
+    document.querySelectorAll('#mobile-menu a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+    
+    // Back to Top Button
+    const backToTopButton = document.getElementById('back-to-top');
+    
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        backToTopButton.classList.remove('hidden');
+      } else {
+        backToTopButton.classList.add('hidden');
+      }
+    });
+    
+    backToTopButton.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    
+    // Form submission
+    const contactForm = document.getElementById('contact-form');
+    if (contactForm) {
+      contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Terima kasih! Pesan Anda telah dikirim. Tim kami akan menghubungi Anda dalam 1x24 jam pada hari kerja.');
+        this.reset();
+      });
+    }
+    
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          window.scrollTo({
+            top: targetElement.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
